@@ -1,31 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://114514st.top/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://github.com/114514stst/blog.git/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://114514st.top/</loc>
-</url>
-<url>
-<loc>https://114514st.top/guan-yu-wo-or-about-me.html</loc>
-<lastmod>2026-08-21T23:24:09+08:00</lastmod>
-</url>
-<url>
-<loc>https://114514st.top/im-cge-cant-get-enough.html</loc>
-<lastmod>2026-08-21T22:46:48+08:00</lastmod>
-</url>
-<url>
-<loc>https://114514st.top/mi-you-or-close-friend.html</loc>
-<lastmod>2026-08-21T22:54:32+08:00</lastmod>
-<image:image>
-<image:loc>https://114514st.top/media/posts/2/53442B69D2C4FB3CF40DD54CC2BDC726.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
-</url>
-<url>
-<loc>https://114514st.top/zhe-wu-yi-shi-nan-beng-de.html</loc>
-<lastmod>2026-08-22T20:13:54+08:00</lastmod>
-<image:image>
-<image:loc>https://114514st.top/media/posts/4/80BD7E93A5C54F03C436EC0F32DD7232.jpg</image:loc>
-<image:title><![CDATA[]]></image:title>
-</image:image>
+<loc>https://github.com/114514stst/blog.git/</loc>
 </url>
 </urlset>
