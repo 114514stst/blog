@@ -2,17 +2,17 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "ST&#x27;sblog",
     "description": "",
-    "home_page_url": "https://github.com/114514stst/blog.git",
-    "feed_url": "https://github.com/114514stst/blog.git/feed.json",
+    "home_page_url": "https://114514st.top",
+    "feed_url": "https://114514st.top/feed.json",
     "user_comment": "",
-    "icon": "https://github.com/114514stst/blog.git/media/website/Wei-Xin-Tu-Pian_20261212213117_19_1188.jpg",
+    "icon": "https://114514st.top/media/website/Wei-Xin-Tu-Pian_20261212213117_19_1188.jpg",
     "author": {
         "name": "Darkmatter"
     },
     "items": [
         {
-            "id": "https://github.com/114514stst/blog.git/111yochackyochack/",
-            "url": "https://github.com/114514stst/blog.git/111yochackyochack/",
+            "id": "https://114514st.top/111yochackyochack/",
+            "url": "https://114514st.top/111yochackyochack/",
             "title": "111yochackyochack",
             "author": {
                 "name": "Darkmatter"
